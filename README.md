@@ -12,7 +12,7 @@
 
 <!-- BEGIN ZHIHUCOOKIE -->
 
-**知乎热榜 Cookie**：✅ 有效 ｜ 最近刷新：2026-08-07 13:14 ｜ 最近检测：2026-12-18 05:15:28
+**知乎热榜 Cookie**：✅ 有效 ｜ 最近刷新：2026-08-07 13:14 ｜ 最近检测：2026-12-18 08:43:28
 
 <!-- END ZHIHUCOOKIE -->
 
@@ -137,15 +137,39 @@ gh workflow run "zhihu-questions update" -R nateafish/trending-in-one
 ## 知乎热门话题
 
 <!-- BEGIN ZHIHUQUESTIONS -->
-<!-- 最后更新时间 Fri Dec 18 2026 05:15:28 GMT+0800 (China Standard Time) -->
+<!-- 最后更新时间 Fri Dec 18 2026 08:43:28 GMT+0800 (China Standard Time) -->
 
 1. [欧盟因「成瘾性」对TikTok开出19.1亿欧元罚单，TikTok称将上诉，如何看待这一处罚？](https://www.zhihu.com/question/2116973431816190000)
-1. [如何看待湖北劲牌宣布2027年起全员每周工作4.5天、年涨薪6000元且不裁员，称这是AI带来的红利？](https://www.zhihu.com/question/2116860774421369300)
+1. [国务院食安办对黑龙江哈尔滨屠宰销售濒死猪肉事件查处挂牌督办，有哪些疑点值得关注？调查可能有哪些难点？](https://www.zhihu.com/question/2116992876605469000)
+1. [如何看待美国总统特朗普在《爱泼斯坦档案透明法案II》即将生效前几分钟将其否决？](https://www.zhihu.com/question/2116885433758111500)
+1. [如何看待xQc 用 Claude “咆哮式编程”做游戏？](https://www.zhihu.com/question/2115761072330351600)
 1. [一向以「真诚」打动消费者的胖东来，为何在卡蓓诺洗发水事件中翻车了？若造假属实，企业要承担哪些法律责任？](https://www.zhihu.com/question/2116829571647664600)
-1. [以军误击致联合国4名维和人员死亡，以军称系炮弹偏离目标所致，其行为将受到哪些处置？](https://www.zhihu.com/question/2116821228145205200)
-1. [网坛名将李娜称「对回报率 3%以上的项目都会提高警惕」，如何看待这种投资观？](https://www.zhihu.com/question/2116899227108501200)
-1. [ai时代普通人何去何从？](https://www.zhihu.com/question/9583592844)
 1. [男孩不想上学被爸爸带出海打渔吐到站不起，这种教育方式可取吗？](https://www.zhihu.com/question/2116695820749874200)
+1. [怎么看前 Google 首席科学家、吴恩达等联署公开信，反对美国要求下载中国 AI 模型实名登记？](https://www.zhihu.com/question/2116651805094437000)
+1. [00 后交大「本质哥」扬言收购智谱、让周受资当 CFO，如何看待其创业构想？为何引发创投圈热议？](https://www.zhihu.com/question/2116658830516017000)
+1. [周杰伦以前能捧红蔡依林、南拳妈妈等人，现在为何捧不红曹杨、派伟俊等人？](https://www.zhihu.com/question/2087857267311895600)
+1. [北方人是怎样判断陌生地方的东南西北方位的？（不许掏手机，古代也没手机，不是人人都带着指南针在身上）？](https://www.zhihu.com/question/2115994173757247500)
+1. [菲律宾副总统莎拉被弹劾，菲律宾政坛将迎来怎样的改变？](https://www.zhihu.com/question/2116942918296658400)
+1. [如何看待湖北劲牌宣布2027年起全员每周工作4.5天、年涨薪6000元且不裁员，称这是AI带来的红利？](https://www.zhihu.com/question/2116860774421369300)
+1. [媒体人爆中国篮协技术标准部负责人张密失联，背后可能涉及改年龄、青年队选手选拔等问题，对此你怎么看？](https://www.zhihu.com/question/2116850667532969000)
+1. [如何评价9.69万起售的比亚迪第三代秦PLUS EV，没有二代刀片电池能卖得动吗？](https://www.zhihu.com/question/2116465742245782000)
+1. [扬子鳄的战斗力真的只能和成年大鹅打成平手么？](https://www.zhihu.com/question/542760928)
+1. [怎么看Anthropic称，2027 年 AI 发展速度是今年的 10 倍，科学和机器人将迎来大变革？](https://www.zhihu.com/question/2116588866421445400)
+1. [网坛名将李娜称「对回报率 3%以上的项目都会提高警惕」，如何看待这种投资观？](https://www.zhihu.com/question/2116899227108501200)
+1. [如果世界上的热武器全部消失，只能用冷兵器对抗，中国会是第一能打的吗？](https://www.zhihu.com/question/2025282188862605000)
+1. [实测结果来看，Deepseek v4.1flash1214究竟怎么样？](https://www.zhihu.com/question/2116700550863627800)
+1. [以军误击致联合国4名维和人员死亡，以军称系炮弹偏离目标所致，其行为将受到哪些处置？](https://www.zhihu.com/question/2116821228145205200)
+1. [为什么 iPhone 使用的是最顶尖的屏幕，但一直没有高频 PWM 调光或 DC 调光？](https://www.zhihu.com/question/621848297)
+1. [老鹰球员丹尼尔斯称现在任意 NBA 球队都能赢二三十年前球队 30 分，这个说法合理吗？](https://www.zhihu.com/question/2115404869221851400)
+1. [参观苏州博物馆后，你最大的感受是什么？](https://www.zhihu.com/question/542980155)
+1. [如何看待哈兰德团队在为潜在离队做准备，他可能的下家是哪里？](https://www.zhihu.com/question/2116117158077937200)
+1. [导师老说要有「问题意识」，到底什么是「问题意识」？怎么培养？](https://www.zhihu.com/question/2105832809449402600)
+1. [小朋友班里有校领导亲戚的小孩，觉得对方受到优待而感到不公平，家长应该怎样引导？](https://www.zhihu.com/question/2114854817738778400)
+1. [漫威电影中雷神到底有多强？](https://www.zhihu.com/question/277009892)
+1. [《复仇者联盟 5》海外首波社交媒体口碑解禁，外媒称评价褒贬不一，如何看待这一口碑表现？](https://www.zhihu.com/question/2116179075303859500)
+1. [程序员现在真的还会审核ai写的代码吗?](https://www.zhihu.com/question/2114767264645911300)
+1. [鱼类一生都在水中，为什么它们的皮肤不会泡胀腐烂？](https://www.zhihu.com/question/444389644)
+1. [ai时代普通人何去何从？](https://www.zhihu.com/question/9583592844)
 1. [华春莹再度出任外交部新闻发言人，哪些信息值得关注？](https://www.zhihu.com/question/2116652239800629200)
 1. [OpenAI发明了新数学工具”算术张量几何“，是否意味着2030菲尔兹奖已经提前锁定一席？](https://www.zhihu.com/question/2116265796653545200)
 1. [我国科研团队刷新氢基超导转变温度纪录，该突破对室温超导研究有哪些推动？](https://www.zhihu.com/question/2116828092526244400)
@@ -158,7 +182,6 @@ gh workflow run "zhihu-questions update" -R nateafish/trending-in-one
 1. [黄仁勋对企业 5% 末等淘汰的看法有道理吗？](https://www.zhihu.com/question/2114411266437665300)
 1. [张家齐称工资依旧被妈妈管着，妈妈从疯狂发消息到互不打扰，怎样看待这种变化？她们之间还有哪些问题难解？](https://www.zhihu.com/question/2116592710689874000)
 1. [宗馥莉拟布局新品牌「哈兜兜」「呦yo快线」，明年销售目标 300 多亿元，如何解读？](https://www.zhihu.com/question/2115590042341077000)
-1. [为什么 iPhone 使用的是最顶尖的屏幕，但一直没有高频 PWM 调光或 DC 调光？](https://www.zhihu.com/question/621848297)
 1. [「君子不器」中的「器」究竟是什么意思？](https://www.zhihu.com/question/2116196044576913200)
 1. [你最敬佩的一位历史学者是谁？为什么？](https://www.zhihu.com/question/662166847)
 1. [《潜伏》里边，谁最懂生活？](https://www.zhihu.com/question/2015511373619152400)
