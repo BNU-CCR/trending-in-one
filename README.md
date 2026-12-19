@@ -12,7 +12,7 @@
 
 <!-- BEGIN ZHIHUCOOKIE -->
 
-**知乎热榜 Cookie**：✅ 有效 ｜ 最近刷新：2026-08-07 13:14 ｜ 最近检测：2026-12-19 15:57:44
+**知乎热榜 Cookie**：✅ 有效 ｜ 最近刷新：2026-08-07 13:14 ｜ 最近检测：2026-12-19 22:13:19
 
 <!-- END ZHIHUCOOKIE -->
 
@@ -272,27 +272,48 @@ gh workflow run "zhihu-questions update" -R nateafish/trending-in-one
 ## 知乎热门话题
 
 <!-- BEGIN ZHIHUQUESTIONS -->
-<!-- 最后更新时间 Sat Dec 19 2026 15:57:44 GMT+0800 (China Standard Time) -->
+<!-- 最后更新时间 Sat Dec 19 2026 22:13:19 GMT+0800 (China Standard Time) -->
 
 1. [路易吉因枪杀美医保巨头CEO被判 35 年监禁，如何解读这一判决？](https://www.zhihu.com/question/2117518434930128100)
+1. [博主称向甘肃灾区捐款 100 万元，实际仅捐 0.1 元，已被行政拘留，他还将承担哪些法律责任？](https://www.zhihu.com/question/2117004512871446500)
+1. [复联5口碑塌了，上映首日遭百万退票，预测总票房将砍半，你认为这是什么造成的？](https://www.zhihu.com/question/2117224982627592000)
+1. [如何评价网友爆料“赵一鸣零食”责成门店员工自掏腰包买下店内未售完的临期商品？](https://www.zhihu.com/question/2115244752308270600)
+1. [正常城市通勤，一个月400-500的油费，有必要换电车吗？](https://www.zhihu.com/question/2116853954965522400)
+1. [为什么有些人存款已经有50万了，买一杯20元的奶茶还是要犹豫半天？](https://www.zhihu.com/question/2113663642373837300)
+1. [怎么看 DeepSeek 回应用 Claude Code 跑分，称绝不会像某些模型一样只适配自家产品？](https://www.zhihu.com/question/2117543860473685000)
+1. [给古代军队每人每天一瓶550 毫升的矿泉水、一罐红牛、一桶泡面，三选一哪项能对军队的加成更大？](https://www.zhihu.com/question/2095250067158464000)
+1. [“004型航母”会成为全球史上最大战舰吗？](https://www.zhihu.com/question/2007777533496677000)
+1. [小学生把「我重生了」写进作文，怎样看待这一现象？短剧对未成年人的生活可能有怎样的影响？](https://www.zhihu.com/question/2116960411773882600)
+1. [网传「本质哥」张林患双相情感障碍，真实情况如何？AI 行业极速内卷，会给从业者带来怎样的心理压力？](https://www.zhihu.com/question/2117276225890807800)
+1. [如何看待诺奖得主 David Baker 用 AI 自查实验室论文，结果发现 4 篇有问题的论文？](https://www.zhihu.com/question/2117572483922633500)
+1. [网友拍到哈尔滨极地公园的企鹅抖个不停，是因为冷吗？为啥企鹅也会被冻得发抖？](https://www.zhihu.com/question/2116295283046999600)
+1. [如何评价Gemini Helium(氦)？](https://www.zhihu.com/question/2117404292034343200)
+1. [如何评价 Anthropic 公司发布的编程语言 Rattle？](https://www.zhihu.com/question/2117419187467559400)
+1. [为什么王力宏这种六边形战士都会在婚恋上翻车？](https://www.zhihu.com/question/2116642261735950000)
+1. [为什么聊天时「反复追问细节」会让人不舒服？](https://www.zhihu.com/question/2115052613112813600)
+1. [服务器 DDR5 内存现货价格较峰值下跌近四成，为啥装电脑买内存还是这么贵？现在继续当「等等党」吗？](https://www.zhihu.com/question/2116897274458661400)
+1. [火车和铁路工作人员怎么看待铁路迷？](https://www.zhihu.com/question/55975283)
+1. [为什么寄生生物普遍都很丑？](https://www.zhihu.com/question/2046140028510852900)
+1. [为什么现在很多90后，00后对领导缺乏敬畏之心？](https://www.zhihu.com/question/2116090977890977500)
+1. [天冷的时候，你们最爱炖什么汤？](https://www.zhihu.com/question/2102077311860348400)
+1. [虾仁和什么菜配好吃？](https://www.zhihu.com/question/466174703)
+1. [硬件已经预装好了，座椅加热、部分智驾功能还要付费订阅，这种模式合理吗？](https://www.zhihu.com/question/2112614278733873200)
+1. [哪座城市的小吃让你至今念念不忘？每每想起来都会流口水，他们本地都有哪些出名好吃的美食？](https://www.zhihu.com/question/2106055740213421800)
+1. [试用期觉得工作不合适，应该趁早离职吗？](https://www.zhihu.com/question/2095475799944122400)
+1. [各位gpt6.3Astra用得顺手吗？](https://www.zhihu.com/question/2115451059653158400)
+1. [如何评价综艺《喜人奇妙夜 3》第二期（下）？](https://www.zhihu.com/question/2117631772770956800)
+1. [如何评价2027考研英语一、英语二难度？你认为哪个部分最难？](https://www.zhihu.com/question/2117653478730491000)
+1. [《武林外传》里的展护卫到底是不是太监？](https://www.zhihu.com/question/453577141)
 1. [南京地铁机场线列车进站时发生弓网打火，乘客破窗逃生，故障可能由什么引起？遇到类似情况该不该破窗？](https://www.zhihu.com/question/2117255931318892000)
 1. [三部门联合调查组发布「尊界V800事件」调查结果，因结构强度设计问题断裂，哪些信息值得关注？](https://www.zhihu.com/question/2117545128818766000)
-1. [复联5口碑塌了，上映首日遭百万退票，预测总票房将砍半，你认为这是什么造成的？](https://www.zhihu.com/question/2117224982627592000)
 1. [明明律师已经很难了，为什么有这么多的中年人义无反顾地投身法考？](https://www.zhihu.com/question/2100326815646667800)
 1. [西南交大女生与店员起争执称「我情绪不稳定」，用热咖啡泼店员致其被烫，「情绪不稳定」能成为泼人理由吗？](https://www.zhihu.com/question/2117286898104325600)
 1. [如何评价2027考研政治难度？今年有哪些题目让你印象深刻？](https://www.zhihu.com/question/2117575288150419200)
 1. [大多数 985 高校已本研倒挂，背后的原因是什么？高校的人才培养结构正发生怎样的变化？](https://www.zhihu.com/question/2117358192044926500)
-1. [如何评价Gemini Helium(氦)？](https://www.zhihu.com/question/2117404292034343200)
 1. [2027 考研初试开考，今年共有347万人报名，你有什么话想送给今年的考研人？](https://www.zhihu.com/question/2116174022149009400)
-1. [如何评价 Anthropic 公司发布的编程语言 Rattle？](https://www.zhihu.com/question/2117419187467559400)
 1. [江淮汽车因制动踏板设计问题召回25321辆尊界，尊界发布召回补偿方案，能保护尊界车主的权益吗？](https://www.zhihu.com/question/2117551533487415600)
-1. [如何评价网友爆料“赵一鸣零食”责成门店员工自掏腰包买下店内未售完的临期商品？](https://www.zhihu.com/question/2115244752308270600)
 1. [Linus 怒批 Linux 纵容超长文件名，提议设文件名 1KB 上限，该方案落地难度有多大？](https://www.zhihu.com/question/2116337123406123500)
-1. [为什么聊天时「反复追问细节」会让人不舒服？](https://www.zhihu.com/question/2115052613112813600)
-1. [为什么王力宏这种六边形战士都会在婚恋上翻车？](https://www.zhihu.com/question/2116642261735950000)
-1. [为什么有些人存款已经有50万了，买一杯20元的奶茶还是要犹豫半天？](https://www.zhihu.com/question/2113663642373837300)
 1. [凡人修仙传动漫205集观众满意吗？](https://www.zhihu.com/question/2108548348428949500)
-1. [服务器 DDR5 内存现货价格较峰值下跌近四成，为啥装电脑买内存还是这么贵？现在继续当「等等党」吗？](https://www.zhihu.com/question/2116897274458661400)
 1. [如何看安卓版微信被攻破，只需发送好友申请，无需同意即可执行恶意代码，腾讯是如何实现全量修复的？](https://www.zhihu.com/question/2117254855265994000)
 1. [比起分数，在孩子身上更应该留意哪些看不见的成长？](https://www.zhihu.com/question/2115738543393974000)
 1. [如何评价26-27赛季勇士1分惜败猛龙的，裁判出现多次明显误判，NBA裁判水平为什么下滑得如此严重？](https://www.zhihu.com/question/2117574338283037000)
