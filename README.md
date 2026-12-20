@@ -12,7 +12,7 @@
 
 <!-- BEGIN ZHIHUCOOKIE -->
 
-**知乎热榜 Cookie**：✅ 有效 ｜ 最近刷新：2026-08-07 13:14 ｜ 最近检测：2026-12-20 14:22:35
+**知乎热榜 Cookie**：✅ 有效 ｜ 最近刷新：2026-08-07 13:14 ｜ 最近检测：2026-12-20 21:22:19
 
 <!-- END ZHIHUCOOKIE -->
 
@@ -230,27 +230,46 @@ gh workflow run "zhihu-questions update" -R nateafish/trending-in-one
 ## 知乎热门话题
 
 <!-- BEGIN ZHIHUQUESTIONS -->
-<!-- 最后更新时间 Sun Dec 20 2026 14:22:35 GMT+0800 (China Standard Time) -->
+<!-- 最后更新时间 Sun Dec 20 2026 21:22:19 GMT+0800 (China Standard Time) -->
 
+1. [哈尔滨病猪事件 60 人被采取刑事强制措施，后续将如何调查？涉事者面临哪些责任？](https://www.zhihu.com/question/2118024555562399700)
 1. [如何看待 Blacklight 对中国工程院院士、清华信息科学技术学院院长戴琼海团队论文的造假质疑？](https://www.zhihu.com/question/2117593105037894000)
-1. [如何看待特朗普称「芯片产自中国，准确的说是中国台湾，有什么理由不卖芯片给出产芯片的国家」？](https://www.zhihu.com/question/2117742550350160100)
+1. [如何看待甘肃省博物馆“马踏飞燕”将被国博借走半年？](https://www.zhihu.com/question/2115152161889961000)
 1. [DeepSeek 3FS 出来了，大伙咋评价？](https://www.zhihu.com/question/2117401071240991000)
+1. [如果太阳熄灭 1 秒钟的话，地球上会在8分20秒后黑一秒钟吗？](https://www.zhihu.com/question/2116914100223604200)
+1. [如何评价小罗伯特·唐尼在《复仇者联盟 5》中饰演的毁灭博士？](https://www.zhihu.com/question/2116521570369921800)
+1. [郭帆透露《流浪地球 3》还在赶工，此前发布的为正片片段，最晚上映前 11 天必须交片，这么赶吗？](https://www.zhihu.com/question/2117440171943663000)
+1. [为什么学校只教going to，而口语中从来都是gonna？](https://www.zhihu.com/question/1983091813662340600)
+1. [高校要求学生直播带货到晚 10 点，这种「教学改革」真能学到知识吗？会带来哪些问题？](https://www.zhihu.com/question/2117712232524014000)
+1. [如何评价智谱预计将在12月推出约3万亿参数的GLM-5.5？](https://www.zhihu.com/question/2108247722511943400)
+1. [卢特尼克在国会接受质询后英伟达股价大涨，后续还将面临哪些监管与调查约束？](https://www.zhihu.com/question/2117507541655611000)
+1. [日本上空出现大量乌鸦，网友惊叹宛如末日，可能是受前几日北海道地震影响吗？乌鸦聚群可能还出于哪些原因？](https://www.zhihu.com/question/2117885096623727900)
+1. [男子被录用后辞掉 23 万年薪工作，入职时被新公司拉黑，法院判赔 8.9 万余元，这赔偿能弥补损失吗？](https://www.zhihu.com/question/2116222293143720700)
+1. [国内电影圈是不是已经迎来它的“雅达利大崩溃”了？](https://www.zhihu.com/question/2105570906672308500)
+1. [歼-20A 完成无战机实现过的垂直环形机动，该动作实战价值体现在哪些方面？](https://www.zhihu.com/question/2116598015242913500)
+1. [中国移动设计院因围标串标被暂停全军采购资格，什么是围标串标？哪些信息值得关注？](https://www.zhihu.com/question/2117254698457744600)
+1. [如何看待 OpenAI 宣称证明 BSD 猜想，2026 年第三个千禧年数学难题有望被 AI 攻克？](https://www.zhihu.com/question/2117915955338687500)
+1. [为什么“穷”字是穴宝盖加个力，而“富”字下面有一个口加一个田？](https://www.zhihu.com/question/1906253829713953300)
+1. [即将年满42岁的詹姆斯在76人还能高效砍下21+7+6，他靠什么保持这种竞技状态？](https://www.zhihu.com/question/2117340632666657000)
+1. [你觉得青稚和白小纯应该和好吗？](https://www.zhihu.com/question/2102546875958170600)
+1. [2026什么让你眼睛发亮、心里发烫？读完的书、做好的菜，还是最热爱的事？你的2026心头好是什么？](https://www.zhihu.com/question/2114746475657941200)
+1. [最近读到什么好书可以分享一下嘛?](https://www.zhihu.com/question/662794089)
+1. [语文真不可以速成吗?](https://www.zhihu.com/question/658093451)
+1. [漫威的成功之道是什么？为什么漫威能搭建起庞大成熟的电影宇宙，而 DC 始终没能做到？](https://www.zhihu.com/question/2111185022249951200)
+1. [如何在美食方面像披萨放菠萝激怒意大利人一样激怒日本和韩国人？](https://www.zhihu.com/question/554499201)
+1. [智慧这东西到底是天生的还是后天培养的？](https://www.zhihu.com/question/1916827495820399900)
+1. [AI 时代下，还让子女从小去学习绘画究竟有没有意义？](https://www.zhihu.com/question/2027401498053592300)
+1. [为什么妖怪都想修成人身?](https://www.zhihu.com/question/1971854034303427800)
+1. [为什么有些人存款已经有50万了，买一杯20元的奶茶还是要犹豫半天？](https://www.zhihu.com/question/2113663642373837300)
+1. [如何评价 2027 考研计算机 408 的试题难度？真的像大家说的「史上最难」吗？](https://www.zhihu.com/question/2118036115684979700)
+1. [如何看待特朗普称「芯片产自中国，准确的说是中国台湾，有什么理由不卖芯片给出产芯片的国家」？](https://www.zhihu.com/question/2117742550350160100)
 1. [郑州一烧烤店遭同行刷近千条恶意差评，3元一条的差评拖垮60万的小店，暴露出哪些问题？商家该如何维权？](https://www.zhihu.com/question/2117644265862067500)
 1. [自媒体称胖东来新乡旧址租金降到 400 万仍无人整体承租，还有盘活机会吗？](https://www.zhihu.com/question/2108249003762659300)
-1. [如何看待甘肃省博物馆“马踏飞燕”将被国博借走半年？](https://www.zhihu.com/question/2115152161889961000)
-1. [中国移动设计院因围标串标被暂停全军采购资格，什么是围标串标？哪些信息值得关注？](https://www.zhihu.com/question/2117254698457744600)
-1. [为什么学校只教going to，而口语中从来都是gonna？](https://www.zhihu.com/question/1983091813662340600)
-1. [如何评价小罗伯特·唐尼在《复仇者联盟 5》中饰演的毁灭博士？](https://www.zhihu.com/question/2116521570369921800)
 1. [如何看待网传DeepSeek推出申请制闭源网络安全模型deepseek-flash-security？](https://www.zhihu.com/question/2117443676691550700)
 1. [江淮汽车发公告称召回尊界对公司当期经营业绩不产生重大影响，客观来看，此事可能会对江淮产生多大的影响？](https://www.zhihu.com/question/2117605225066524700)
 1. [张雪建议董路跟孙继海带队踢一场，称谁赢给谁赞助 1000 万，你们觉得孙继海敢应战吗？](https://www.zhihu.com/question/2117524516796745000)
 1. [单打世界冠军石宇奇2-1险胜羽龙1号机器人，羽毛球机器人现在发展到了什么水平？](https://www.zhihu.com/question/2117679550024962300)
-1. [国内电影圈是不是已经迎来它的“雅达利大崩溃”了？](https://www.zhihu.com/question/2105570906672308500)
-1. [如何在美食方面像披萨放菠萝激怒意大利人一样激怒日本和韩国人？](https://www.zhihu.com/question/554499201)
-1. [男子被录用后辞掉 23 万年薪工作，入职时被新公司拉黑，法院判赔 8.9 万余元，这赔偿能弥补损失吗？](https://www.zhihu.com/question/2116222293143720700)
-1. [为什么“穷”字是穴宝盖加个力，而“富”字下面有一个口加一个田？](https://www.zhihu.com/question/1906253829713953300)
 1. [如何评价北京大学数学教授不得已用 AI 加快论文进度，引用西游记感叹论文「不完美」？](https://www.zhihu.com/question/2117401245040366300)
-1. [如果太阳熄灭 1 秒钟的话，地球上会在8分20秒后黑一秒钟吗？](https://www.zhihu.com/question/2116914100223604200)
 1. [怎么看美国四州起诉 OpenAI、Anthropic 等巨头，要求暂停高风险 AI 研发？](https://www.zhihu.com/question/2116814561781213000)
 1. [如何评价《现在就出发4》最后一期金晨回归？](https://www.zhihu.com/question/2116604214394753800)
 1. [霍启刚接棒霍震霆任香港奥委会会长，将如何推动香港体育发展？](https://www.zhihu.com/question/2117005208928646700)
@@ -261,7 +280,6 @@ gh workflow run "zhihu-questions update" -R nateafish/trending-in-one
 1. [为什么王力宏这种六边形战士都会在婚恋上翻车？](https://www.zhihu.com/question/2116642261735950000)
 1. [字节 CEO 称视频生成的 tokens 消耗仅占 1.4%，这种算力分配逻辑有哪些参考价值？](https://www.zhihu.com/question/2116511796781752800)
 1. [博主称向甘肃灾区捐款 100 万元，实际仅捐 0.1 元，已被行政拘留，他还将承担哪些法律责任？](https://www.zhihu.com/question/2117004512871446500)
-1. [漫威的成功之道是什么？为什么漫威能搭建起庞大成熟的电影宇宙，而 DC 始终没能做到？](https://www.zhihu.com/question/2111185022249951200)
 1. [怎么看 OpenAI 用AI给 DeepSeek 和 Kimi 做性能优化，推理速度最高提升116%？](https://www.zhihu.com/question/2117571799584133400)
 1. [“004型航母”会成为全球史上最大战舰吗？](https://www.zhihu.com/question/2007777533496677000)
 1. [罗素兄弟直言《复联 5》不是打安全牌的电影，上映前已清楚哪里会有争议，并深思熟虑过，怎样看待这一表态？](https://www.zhihu.com/question/2117579452280595700)
@@ -275,7 +293,6 @@ gh workflow run "zhihu-questions update" -R nateafish/trending-in-one
 1. [英国首相伯纳姆提议废除近700年历史的贵族院，王室罕见表态，他能做到么，君主立宪制会受影响吗？](https://www.zhihu.com/question/2116993718838416400)
 1. [服务器 DDR5 内存现货价格较峰值下跌近四成，为啥装电脑买内存还是这么贵？现在继续当「等等党」吗？](https://www.zhihu.com/question/2116897274458661400)
 1. [如何评价网友爆料“赵一鸣零食”责成门店员工自掏腰包买下店内未售完的临期商品？](https://www.zhihu.com/question/2115244752308270600)
-1. [为什么有些人存款已经有50万了，买一杯20元的奶茶还是要犹豫半天？](https://www.zhihu.com/question/2113663642373837300)
 1. [给古代军队每人每天一瓶550 毫升的矿泉水、一罐红牛、一桶泡面，三选一哪项能对军队的加成更大？](https://www.zhihu.com/question/2095250067158464000)
 1. [2026 年有哪些糟糕的游戏活动运营案例？它失败在哪？](https://www.zhihu.com/question/2111863779403232300)
 1. [和最好的朋友慢慢走散之后，你有没有想过主动联系他一次？](https://www.zhihu.com/question/2117171985369261600)
