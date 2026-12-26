@@ -1,4 +1,135 @@
 [
+  {
+    "url": "https://so.toutiao.com/search?keyword=中国AI公司拒绝向Anthropic授权",
+    "word": "中国AI公司拒绝向Anthropic授权"
+  },
+  { "url": "https://so.toutiao.com/search?keyword=荷兰光刻机巨头为何急着自救", "word": "荷兰光刻机巨头为何急着自救" },
+  { "url": "https://so.toutiao.com/search?keyword=2026这些突破振奋人心", "word": "2026这些突破振奋人心" },
+  {
+    "url": "https://so.toutiao.com/search?keyword=毛主席孙媳诵读“我失杨花君失柳”",
+    "word": "毛主席孙媳诵读“我失杨花君失柳”"
+  },
+  {
+    "url": "https://so.toutiao.com/search?keyword=中纪委指导县级查办一批小官大贪",
+    "word": "中纪委指导县级查办一批小官大贪"
+  },
+  {
+    "url": "https://so.toutiao.com/search?keyword=嫂子清理小姑家门口杂草等她回家过年",
+    "word": "嫂子清理小姑家门口杂草等她回家过年"
+  },
+  { "url": "https://so.toutiao.com/search?keyword=重温毛主席留下的传世名句", "word": "重温毛主席留下的传世名句" },
+  { "url": "https://so.toutiao.com/search?keyword=人民日报评上海打车新规", "word": "人民日报评上海打车新规" },
+  {
+    "url": "https://so.toutiao.com/search?keyword=七旬夫妇4年投保889万元无力续缴",
+    "word": "七旬夫妇4年投保889万元无力续缴"
+  },
+  { "url": "https://so.toutiao.com/search?keyword=重庆熊猫列车火爆首发", "word": "重庆熊猫列车火爆首发" },
+  {
+    "url": "https://so.toutiao.com/search?keyword=这些降雪天气相关信息都是假的",
+    "word": "这些降雪天气相关信息都是假的"
+  },
+  { "url": "https://so.toutiao.com/search?keyword=22岁乡镇女教师厕所烧炭身亡", "word": "22岁乡镇女教师厕所烧炭身亡" },
+  { "url": "https://so.toutiao.com/search?keyword=黄轩是如何逆袭的", "word": "黄轩是如何逆袭的" },
+  { "url": "https://so.toutiao.com/search?keyword=中国对美反制还有哪些王牌", "word": "中国对美反制还有哪些王牌" },
+  { "url": "https://so.toutiao.com/search?keyword=血管干净的人有何特征", "word": "血管干净的人有何特征" },
+  { "url": "https://so.toutiao.com/search?keyword=探访武汉东湖宾馆毛主席故居", "word": "探访武汉东湖宾馆毛主席故居" },
+  { "url": "https://so.toutiao.com/search?keyword=EUV光刻绕不开日本吗", "word": "EUV光刻绕不开日本吗" },
+  { "url": "https://so.toutiao.com/search?keyword=美芯片法案对中国有何影响", "word": "美芯片法案对中国有何影响" },
+  {
+    "url": "https://so.toutiao.com/search?keyword=中国最大补给舰开始海试有何意义",
+    "word": "中国最大补给舰开始海试有何意义"
+  },
+  {
+    "url": "https://so.toutiao.com/search?keyword=俄乌圣诞节停火%20前线乌军吐心声",
+    "word": "俄乌圣诞节停火 前线乌军吐心声"
+  },
+  { "url": "https://so.toutiao.com/search?keyword=金饰价逼近1100元", "word": "金饰价逼近1100元" },
+  {
+    "url": "https://so.toutiao.com/search?keyword=轿车撞翻电动车%20司机拒不承认",
+    "word": "轿车撞翻电动车 司机拒不承认"
+  },
+  { "url": "https://so.toutiao.com/search?keyword=乌军战机保障为何陷入困境", "word": "乌军战机保障为何陷入困境" },
+  {
+    "url": "https://so.toutiao.com/search?keyword=比亚迪第3000座闪充高速站落成",
+    "word": "比亚迪第3000座闪充高速站落成"
+  },
+  {
+    "url": "https://so.toutiao.com/search?keyword=贝森特嘲讽伊朗%20伊回怼其为债务部长",
+    "word": "贝森特嘲讽伊朗 伊回怼其为债务部长"
+  },
+  {
+    "url": "https://so.toutiao.com/search?keyword=95后女生担心被哥嫂吃绝户立遗嘱",
+    "word": "95后女生担心被哥嫂吃绝户立遗嘱"
+  },
+  {
+    "url": "https://so.toutiao.com/search?keyword=伊朗议长：美国已无力实现军事目标",
+    "word": "伊朗议长：美国已无力实现军事目标"
+  },
+  {
+    "url": "https://so.toutiao.com/search?keyword=李雪琴和刘浩存同框被网友形容一样瘦",
+    "word": "李雪琴和刘浩存同框被网友形容一样瘦"
+  },
+  {
+    "url": "https://so.toutiao.com/search?keyword=济滨高铁首发列车成鲁北文旅流动展台",
+    "word": "济滨高铁首发列车成鲁北文旅流动展台"
+  },
+  { "url": "https://so.toutiao.com/search?keyword=羽绒服的水有多深", "word": "羽绒服的水有多深" },
+  { "url": "https://so.toutiao.com/search?keyword=A股最后一周跨年行情还有戏吗", "word": "A股最后一周跨年行情还有戏吗" },
+  { "url": "https://so.toutiao.com/search?keyword=体检查出颈动脉斑块能逆转吗", "word": "体检查出颈动脉斑块能逆转吗" },
+  { "url": "https://so.toutiao.com/search?keyword=山东重回全国高铁第一省", "word": "山东重回全国高铁第一省" },
+  {
+    "url": "https://so.toutiao.com/search?keyword=专家建议下调房贷利率让居民少还房贷",
+    "word": "专家建议下调房贷利率让居民少还房贷"
+  },
+  {
+    "url": "https://so.toutiao.com/search?keyword=舞者张华去世%20曾亮相《舞蹈新风暴》",
+    "word": "舞者张华去世 曾亮相《舞蹈新风暴》"
+  },
+  {
+    "url": "https://so.toutiao.com/search?keyword=安雯账号发讣告：丧事从简%20谢绝吊唁",
+    "word": "安雯账号发讣告：丧事从简 谢绝吊唁"
+  },
+  { "url": "https://so.toutiao.com/search?keyword=女子一周内累计变现4公斤黄金", "word": "女子一周内累计变现4公斤黄金" },
+  { "url": "https://so.toutiao.com/search?keyword=李嘉欣晒一家三口合照", "word": "李嘉欣晒一家三口合照" },
+  { "url": "https://so.toutiao.com/search?keyword=Anthropic解禁最强Model%208", "word": "Anthropic解禁最强Model 8" },
+  {
+    "url": "https://so.toutiao.com/search?keyword=古巴小学生练习快速躲到课桌下",
+    "word": "古巴小学生练习快速躲到课桌下"
+  },
+  {
+    "url": "https://so.toutiao.com/search?keyword=俞敏洪在冰雪大世界喊话雷军请吃饭",
+    "word": "俞敏洪在冰雪大世界喊话雷军请吃饭"
+  },
+  { "url": "https://so.toutiao.com/search?keyword=年轻人不换手机有何影响", "word": "年轻人不换手机有何影响" },
+  {
+    "url": "https://so.toutiao.com/search?keyword=美伊谈判陷僵局%20中东火药桶分歧何解",
+    "word": "美伊谈判陷僵局 中东火药桶分歧何解"
+  },
+  {
+    "url": "https://so.toutiao.com/search?keyword=马斯克：星链不能用于进攻性军事行动",
+    "word": "马斯克：星链不能用于进攻性军事行动"
+  },
+  {
+    "url": "https://so.toutiao.com/search?keyword=北京地铁22号线开通有哪些注意事项",
+    "word": "北京地铁22号线开通有哪些注意事项"
+  },
+  {
+    "url": "https://so.toutiao.com/search?keyword=雷军称2027年小米汽车将造更好的车",
+    "word": "雷军称2027年小米汽车将造更好的车"
+  },
+  { "url": "https://so.toutiao.com/search?keyword=主持人夫妻的真实育儿手记", "word": "主持人夫妻的真实育儿手记" },
+  {
+    "url": "https://so.toutiao.com/search?keyword=专家辟谣2027是无春年不宜婚嫁",
+    "word": "专家辟谣2027是无春年不宜婚嫁"
+  },
+  {
+    "url": "https://so.toutiao.com/search?keyword=东方甄选冰雪大世界快闪店揭幕",
+    "word": "东方甄选冰雪大世界快闪店揭幕"
+  },
+  {
+    "url": "https://so.toutiao.com/search?keyword=马斯克：明年AI将全方面超越人类",
+    "word": "马斯克：明年AI将全方面超越人类"
+  },
   { "url": "https://so.toutiao.com/search?keyword=解放军重装运输大场面来了", "word": "解放军重装运输大场面来了" },
   { "url": "https://so.toutiao.com/search?keyword=各地游客齐聚韶山缅怀毛泽东", "word": "各地游客齐聚韶山缅怀毛泽东" },
   { "url": "https://so.toutiao.com/search?keyword=中国乡村何以成为旅游范本", "word": "中国乡村何以成为旅游范本" },
@@ -22,23 +153,10 @@
     "word": "18岁小伙打零工攒钱骑电摩到韶山"
   },
   {
-    "url": "https://so.toutiao.com/search?keyword=这些降雪天气相关信息都是假的",
-    "word": "这些降雪天气相关信息都是假的"
-  },
-  {
-    "url": "https://so.toutiao.com/search?keyword=李雪琴和刘浩存同框被网友形容一样瘦",
-    "word": "李雪琴和刘浩存同框被网友形容一样瘦"
-  },
-  {
     "url": "https://so.toutiao.com/search?keyword=刘德华演唱会第七场嘉宾是钟镇涛",
     "word": "刘德华演唱会第七场嘉宾是钟镇涛"
   },
   { "url": "https://so.toutiao.com/search?keyword=台湾新任县市长上任", "word": "台湾新任县市长上任" },
-  {
-    "url": "https://so.toutiao.com/search?keyword=95后女生担心被哥嫂吃绝户立遗嘱",
-    "word": "95后女生担心被哥嫂吃绝户立遗嘱"
-  },
-  { "url": "https://so.toutiao.com/search?keyword=人民日报评上海打车新规", "word": "人民日报评上海打车新规" },
   {
     "url": "https://so.toutiao.com/search?keyword=张杰发文回应观看刘德华演唱会",
     "word": "张杰发文回应观看刘德华演唱会"
@@ -69,7 +187,6 @@
   },
   { "url": "https://so.toutiao.com/search?keyword=299元和2999元的羽绒服差在哪", "word": "299元和2999元的羽绒服差在哪" },
   { "url": "https://so.toutiao.com/search?keyword=柯洁谈AI焦虑", "word": "柯洁谈AI焦虑" },
-  { "url": "https://so.toutiao.com/search?keyword=血管干净的人有何特征", "word": "血管干净的人有何特征" },
   {
     "url": "https://so.toutiao.com/search?keyword=雷军感冒直播%20网友感慨太拼了",
     "word": "雷军感冒直播 网友感慨太拼了"
