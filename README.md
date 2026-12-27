@@ -119,12 +119,13 @@ gh workflow run "zhihu-questions update" -R nateafish/trending-in-one
 ## 知乎热搜榜
 
 <!-- BEGIN ZHIHUSEARCH -->
-<!-- 最后更新时间 Mon Dec 28 2026 03:41:13 GMT+0800 (China Standard Time) -->
+<!-- 最后更新时间 Mon Dec 28 2026 07:45:48 GMT+0800 (China Standard Time) -->
 
 1. [美军舰距古巴海岸仅12公里](https://www.zhihu.com/search?q=%E7%BE%8E%E5%86%9B%E8%88%B0%E8%B7%9D%E5%8F%A4%E5%B7%B4%E6%B5%B7%E5%B2%B8%E4%BB%8512%E5%85%AC%E9%87%8C)
-1. [多家银企直联账户遭AI攻击](https://www.zhihu.com/search?q=%E5%A4%9A%E5%AE%B6%E9%93%B6%E4%BC%81%E7%9B%B4%E8%81%94%E8%B4%A6%E6%88%B7%E9%81%ADAI%E6%94%BB%E5%87%BB)
 1. [黄霄雲拿工作人员脑袋当蛋糕底座](https://www.zhihu.com/search?q=%E9%BB%84%E9%9C%84%E9%9B%B2%E6%8B%BF%E5%B7%A5%E4%BD%9C%E4%BA%BA%E5%91%98%E8%84%91%E8%A2%8B%E5%BD%93%E8%9B%8B%E7%B3%95%E5%BA%95%E5%BA%A7)
 1. [古巴称不会投降也不会措手不及](https://www.zhihu.com/search?q=%E5%8F%A4%E5%B7%B4%E7%A7%B0%E4%B8%8D%E4%BC%9A%E6%8A%95%E9%99%8D%E4%B9%9F%E4%B8%8D%E4%BC%9A%E6%8E%AA%E6%89%8B%E4%B8%8D%E5%8F%8A)
+1. [多家银企直联账户遭AI攻击](https://www.zhihu.com/search?q=%E5%A4%9A%E5%AE%B6%E9%93%B6%E4%BC%81%E7%9B%B4%E8%81%94%E8%B4%A6%E6%88%B7%E9%81%ADAI%E6%94%BB%E5%87%BB)
+1. [特朗普拒签芯片管制法案](https://www.zhihu.com/search?q=%E7%89%B9%E6%9C%97%E6%99%AE%E6%8B%92%E7%AD%BE%E8%8A%AF%E7%89%87%E7%AE%A1%E5%88%B6%E6%B3%95%E6%A1%88)
 1. [女生怕被哥嫂吃绝户立遗嘱](https://www.zhihu.com/search?q=%E5%A5%B3%E7%94%9F%E6%80%95%E8%A2%AB%E5%93%A5%E5%AB%82%E5%90%83%E7%BB%9D%E6%88%B7%E7%AB%8B%E9%81%97%E5%98%B1)
 1. [媒体发文驳经济寒冬论](https://www.zhihu.com/search?q=%E5%AA%92%E4%BD%93%E5%8F%91%E6%96%87%E9%A9%B3%E7%BB%8F%E6%B5%8E%E5%AF%92%E5%86%AC%E8%AE%BA)
 1. [央视曝社保挂靠代缴黑灰产](https://www.zhihu.com/search?q=%E5%A4%AE%E8%A7%86%E6%9B%9D%E7%A4%BE%E4%BF%9D%E6%8C%82%E9%9D%A0%E4%BB%A3%E7%BC%B4%E9%BB%91%E7%81%B0%E4%BA%A7)
