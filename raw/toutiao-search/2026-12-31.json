@@ -1,4 +1,126 @@
 [
+  { "url": "https://so.toutiao.com/search?keyword=新年贺词金句来了", "word": "新年贺词金句来了" },
+  { "url": "https://so.toutiao.com/search?keyword=新年贺词完整视频", "word": "新年贺词完整视频" },
+  { "url": "https://so.toutiao.com/search?keyword=幸福需要大家一起创造和守护", "word": "幸福需要大家一起创造和守护" },
+  {
+    "url": "https://so.toutiao.com/search?keyword=好日子不仅要物质富足还要精神富有",
+    "word": "好日子不仅要物质富足还要精神富有"
+  },
+  { "url": "https://so.toutiao.com/search?keyword=带着热爱和期许一起奔赴2027", "word": "带着热爱和期许一起奔赴2027" },
+  { "url": "https://so.toutiao.com/search?keyword=每天吃一个苹果会升高血糖吗", "word": "每天吃一个苹果会升高血糖吗" },
+  { "url": "https://so.toutiao.com/search?keyword=姑姑20年前旧衣被侄女穿火了", "word": "姑姑20年前旧衣被侄女穿火了" },
+  { "url": "https://so.toutiao.com/search?keyword=特朗普六度打击“台独”", "word": "特朗普六度打击“台独”" },
+  { "url": "https://so.toutiao.com/search?keyword=2027年全国两会召开时间公布", "word": "2027年全国两会召开时间公布" },
+  { "url": "https://so.toutiao.com/search?keyword=多家手机厂商宣布降价", "word": "多家手机厂商宣布降价" },
+  { "url": "https://so.toutiao.com/search?keyword=中央广播电视总台跨年晚会", "word": "中央广播电视总台跨年晚会" },
+  { "url": "https://so.toutiao.com/search?keyword=巴特尔任自然资源部部长", "word": "巴特尔任自然资源部部长" },
+  { "url": "https://so.toutiao.com/search?keyword=新年启新程%20开篇先清朗", "word": "新年启新程 开篇先清朗" },
+  { "url": "https://so.toutiao.com/search?keyword=浙江卫视跨年演唱会", "word": "浙江卫视跨年演唱会" },
+  {
+    "url": "https://so.toutiao.com/search?keyword=国防部：美方臆测中国军力发展",
+    "word": "国防部：美方臆测中国军力发展"
+  },
+  {
+    "url": "https://so.toutiao.com/search?keyword=华为营收破万亿%20美国为何锁不住",
+    "word": "华为营收破万亿 美国为何锁不住"
+  },
+  { "url": "https://so.toutiao.com/search?keyword=东方卫视跨年晚会", "word": "东方卫视跨年晚会" },
+  {
+    "url": "https://so.toutiao.com/search?keyword=哈尔滨中央大街开启人挤人模式",
+    "word": "哈尔滨中央大街开启人挤人模式"
+  },
+  {
+    "url": "https://so.toutiao.com/search?keyword=邵永灵：中国还有两张反制美国的王牌",
+    "word": "邵永灵：中国还有两张反制美国的王牌"
+  },
+  { "url": "https://so.toutiao.com/search?keyword=北京卫视跨年晚会", "word": "北京卫视跨年晚会" },
+  {
+    "url": "https://so.toutiao.com/search?keyword=重庆解放碑人山人海等新年钟声敲响",
+    "word": "重庆解放碑人山人海等新年钟声敲响"
+  },
+  {
+    "url": "https://so.toutiao.com/search?keyword=欠银行十几万没还用9999手机号抵债",
+    "word": "欠银行十几万没还用9999手机号抵债"
+  },
+  {
+    "url": "https://so.toutiao.com/search?keyword=罗振宇2027时间的朋友跨年演讲",
+    "word": "罗振宇2027时间的朋友跨年演讲"
+  },
+  {
+    "url": "https://so.toutiao.com/search?keyword=中共中央组织部祝广大党员新年快乐",
+    "word": "中共中央组织部祝广大党员新年快乐"
+  },
+  {
+    "url": "https://so.toutiao.com/search?keyword=证监会有关部门负责人答记者问",
+    "word": "证监会有关部门负责人答记者问"
+  },
+  { "url": "https://so.toutiao.com/search?keyword=多地禁烧冥币纸钱将被纠错", "word": "多地禁烧冥币纸钱将被纠错" },
+  { "url": "https://so.toutiao.com/search?keyword=直击各地跨年现场", "word": "直击各地跨年现场" },
+  { "url": "https://so.toutiao.com/search?keyword=节后A股怎么走", "word": "节后A股怎么走" },
+  { "url": "https://so.toutiao.com/search?keyword=大兴安岭一地最低气温-30℃", "word": "大兴安岭一地最低气温-30℃" },
+  {
+    "url": "https://so.toutiao.com/search?keyword=女孩来武汉跨年恰逢元旦当天满18岁",
+    "word": "女孩来武汉跨年恰逢元旦当天满18岁"
+  },
+  {
+    "url": "https://so.toutiao.com/search?keyword=男老师长期给女学生发暧昧微信被行拘",
+    "word": "男老师长期给女学生发暧昧微信被行拘"
+  },
+  { "url": "https://so.toutiao.com/search?keyword=四川卫视跨年晚会", "word": "四川卫视跨年晚会" },
+  { "url": "https://so.toutiao.com/search?keyword=美国为何把中国车挡到2042年", "word": "美国为何把中国车挡到2042年" },
+  {
+    "url": "https://so.toutiao.com/search?keyword=肖天亮、王小鸣被免去人大职务",
+    "word": "肖天亮、王小鸣被免去人大职务"
+  },
+  { "url": "https://so.toutiao.com/search?keyword=Anthropic岁末大乱斗", "word": "Anthropic岁末大乱斗" },
+  {
+    "url": "https://so.toutiao.com/search?keyword=武汉街头市民手持五星红旗拍照留念",
+    "word": "武汉街头市民手持五星红旗拍照留念"
+  },
+  {
+    "url": "https://so.toutiao.com/search?keyword=美国正式退出联合国教科文组织",
+    "word": "美国正式退出联合国教科文组织"
+  },
+  {
+    "url": "https://so.toutiao.com/search?keyword=OPPO将于2027年1月1日对部分机型降价",
+    "word": "OPPO将于2027年1月1日对部分机型降价"
+  },
+  { "url": "https://so.toutiao.com/search?keyword=广州元旦灯光秀来了", "word": "广州元旦灯光秀来了" },
+  {
+    "url": "https://so.toutiao.com/search?keyword=美国袭击古巴会引发蝴蝶效应吗",
+    "word": "美国袭击古巴会引发蝴蝶效应吗"
+  },
+  { "url": "https://so.toutiao.com/search?keyword=31国发言仅一国完全支持美国", "word": "31国发言仅一国完全支持美国" },
+  {
+    "url": "https://so.toutiao.com/search?keyword=国防部：一些势力选择性忽视日本扩军",
+    "word": "国防部：一些势力选择性忽视日本扩军"
+  },
+  {
+    "url": "https://so.toutiao.com/search?keyword=南方小姐姐零下20多度穿艾莎裙拍照",
+    "word": "南方小姐姐零下20多度穿艾莎裙拍照"
+  },
+  {
+    "url": "https://so.toutiao.com/search?keyword=GUCCI母公司CEO称客户为疯子后道歉",
+    "word": "GUCCI母公司CEO称客户为疯子后道歉"
+  },
+  {
+    "url": "https://so.toutiao.com/search?keyword=国防部批日本大学生集体参拜靖国神社",
+    "word": "国防部批日本大学生集体参拜靖国神社"
+  },
+  { "url": "https://so.toutiao.com/search?keyword=杨鸣回应从辽篮下课原因", "word": "杨鸣回应从辽篮下课原因" },
+  { "url": "https://so.toutiao.com/search?keyword=2027年是AI时代的乱纪元吗", "word": "2027年是AI时代的乱纪元吗" },
+  {
+    "url": "https://so.toutiao.com/search?keyword=赖岳谦：若起冲突战场恐将在日本发生",
+    "word": "赖岳谦：若起冲突战场恐将在日本发生"
+  },
+  {
+    "url": "https://so.toutiao.com/search?keyword=央视跨年晚会《赴星海》致敬航天人",
+    "word": "央视跨年晚会《赴星海》致敬航天人"
+  },
+  {
+    "url": "https://so.toutiao.com/search?keyword=老赖坐拥2000万房产欠600万不还获刑",
+    "word": "老赖坐拥2000万房产欠600万不还获刑"
+  },
   { "url": "https://so.toutiao.com/search?keyword=策划小米SU7对撞测试博主获刑", "word": "策划小米SU7对撞测试博主获刑" },
   {
     "url": "https://so.toutiao.com/search?keyword=华为把手机电池做到了12100mAh",
@@ -9,7 +131,6 @@
     "url": "https://so.toutiao.com/search?keyword=特朗普签公告对精炼铜征收15%关税",
     "word": "特朗普签公告对精炼铜征收15%关税"
   },
-  { "url": "https://so.toutiao.com/search?keyword=31国发言仅一国完全支持美国", "word": "31国发言仅一国完全支持美国" },
   {
     "url": "https://so.toutiao.com/search?keyword=女子冬天穿裙子%20里面套了两条棉裤",
     "word": "女子冬天穿裙子 里面套了两条棉裤"
@@ -54,10 +175,6 @@
   {
     "url": "https://so.toutiao.com/search?keyword=美议员：每任总统都坚持一个中国政策",
     "word": "美议员：每任总统都坚持一个中国政策"
-  },
-  {
-    "url": "https://so.toutiao.com/search?keyword=GUCCI母公司CEO称客户为疯子后道歉",
-    "word": "GUCCI母公司CEO称客户为疯子后道歉"
   },
   {
     "url": "https://so.toutiao.com/search?keyword=央视及各大卫视跨年夜阵容官宣",
